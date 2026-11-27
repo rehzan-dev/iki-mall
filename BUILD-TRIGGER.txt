@@ -1,0 +1,1 @@
+v1.0.11 rebuild trigger — parts verified byte-identical to the local pack, archive integrity OK. Previous run failed at Unpack; retrying to rule out a transient runner issue.
